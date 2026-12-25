@@ -76,3 +76,7 @@ yolo predict model=runs/model/weights/best.pt source=0 show=True conf=0.6
 ## Tech
 
 Python · OpenCV · NumPy · Ultralytics YOLO (v8, 26) · PyTorch · Roboflow · Matplotlib · Google Colab
+
+## License
+
+MIT for the code, see [LICENSE](LICENSE). The images in `assets/` are not covered by it.
